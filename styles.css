@@ -1,0 +1,77 @@
+/*
+    * = TUDO
+*/
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Bangers", system-ui;
+}
+
+html{
+    height: 100%;
+}
+
+body {
+    background-image: url("imagesGTA/background2.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.textos{
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+
+}
+
+.nome{
+    /* troca a fonte do texto */
+    color:#ff3cac;
+    /* troca o tamanho da fonte */
+    font-size: 360px;
+    position: absolute;
+    bottom: 500px;
+    /* alinhamento do texto */
+    text-align: center;
+    /* Largura */
+    width: 100%;
+}
+
+h1{
+    font-size: 72px;
+    color: #ffffff;
+}
+
+.texto-apoio{
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.etiqueta{
+    font-size: 26px;
+    color: #ffd319;
+    top: 40px;
+}
+
+.personagem{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    /* altura */
+    height: 700px;
+    margin: auto;
+}
+/*
+h1 - seletor
+color - propriedade
+red - valor da propriedade
+SEMPRE - TERMINAR com ;
+SEMPRE - Colocar : entre propriedades e valor
+
+bottom = baixo
+top = cima
+left = esquerda
+right = direita
+*/
